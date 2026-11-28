@@ -870,7 +870,7 @@
   "3321": {
     "id": "3321",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "29/11/2026",
     "t": "5:30 AM",
