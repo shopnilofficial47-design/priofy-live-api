@@ -588,7 +588,7 @@
   "3302": {
     "id": "3302",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "29/11/2026",
     "t": "5:15 PM",
