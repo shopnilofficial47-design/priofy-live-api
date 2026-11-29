@@ -953,7 +953,7 @@
   "3309": {
     "id": "3309",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "29/11/2026",
     "t": "7:00 PM",
@@ -999,6 +999,20 @@
         "drm": "",
         "ref": "",
         "ua": "PXoOJ9AUrf2J7W8HmNeII5/Pv3lP60QiOZXQvv9hWlLPk/ZAK4qj0gP5VQe5uNJnl1lHx7ojeustaqYWe20BncLAkZZcpz7KuwKVFf97/B6+STBR2PrdVk7ll8zqrIi/G86dBPwYOYmS5ivRQ7J7SYcsb1yHXd0yLMiJET+rMms="
+      },
+      {
+        "n": "lflL++fbjRYHwrPCc8svLo6jI0jixk8v0UFpiX/bYNg=",
+        "u": "jWOGqscojkH9YqAtOnSsZ9wMlHIBEzRyGtzlQwXCL2Sre1WYxd9W6sq/evN7bQlSNEP7xjuBKRAvAm+yGCQsWsKw+tClj8bA1HbxvOFEqbGXEjd5xcY6dZbyO3R9y9AfRhlKV2InAIyk5SwCgCI799BZwLtIve0CKKF++3U3/W2FUENvyS1ABNgNxy+fehpE",
+        "drm": "YYiJJa/FSlE00PyBGYCitkFZ05hSC9wfotQ7BPG6EDokME+ziNbdptvwx5T8GpqeggtvTauQQCNAsuk92xQNWshgoZfRHfWbQPrvfpA/p1c=",
+        "ref": "",
+        "ua": "PXoOJ9AUrf2J7W8HmNeII5/Pv3lP60QiOZXQvv9hWlLPk/ZAK4qj0gP5VQe5uNJnl1lHx7ojeustaqYWe20BncLAkZZcpz7KuwKVFf97/B6+STBR2PrdVk7ll8zqrIi/G86dBPwYOYmS5ivRQ7J7SYcsb1yHXd0yLMiJET+rMms="
+      },
+      {
+        "n": "5lU0+KpfdDfkv9xJgBrBTA==",
+        "u": "pQ7lzh3dn51Qb6UvXnlLfjtxhBpUFcAm+TMDS64TFs8TalLpHgrrizJpk7ZcXMsSwiu2AsIfecUjO5Ag+L+Tl7hWZQ9v2v31r3zFLeY0rjZNFt5mBanRIdw08qhtjEwm6DYRuWlxprodNpCXCPfS0RyZ2048x9LuSfnS6SM27U7lQ0rkFK2cYbFaZhXPTU1FGxoCoxiWf8a9/ytqdMeujOu0eezO40JgDa0hUyG3X6cuCa+woL3slrrlRnOBz1TovGuFulNqzmluxKjxmX2foV+Gh/Tq6sAMsSVWlEsljOE=",
+        "drm": "",
+        "ref": "",
+        "ua": "PXoOJ9AUrf2J7W8HmNeII5/Pv3lP60QiOZXQvv9hWlLPk/ZAK4qj0gP5VQe5uNJnl1lHx7ojeustaqYWe20BncLAkZZcpz7KuwKVFf97/B6+STBR2PrdVk7ll8zqrIi/G86dBPwYOYmS5ivRQ7J7SYcsb1yHXd0yLMiJET+rMms="
       }
     ]
   },
@@ -1037,7 +1051,7 @@
   "3313": {
     "id": "3313",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "29/11/2026",
     "t": "7:00 PM",
@@ -1100,7 +1114,7 @@
   "3317": {
     "id": "3317",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "29/11/2026",
     "t": "7:00 PM",
