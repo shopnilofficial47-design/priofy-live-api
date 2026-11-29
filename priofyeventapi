@@ -839,7 +839,7 @@
   "3326": {
     "id": "3326",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "29/11/2026",
     "t": "10:30 AM",
