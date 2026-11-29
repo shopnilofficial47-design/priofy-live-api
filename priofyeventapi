@@ -940,7 +940,7 @@
   "3303": {
     "id": "3303",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "29/11/2026",
     "t": "7:30 PM",
@@ -978,7 +978,7 @@
   "3304": {
     "id": "3304",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "29/11/2026",
     "t": "7:30 PM",
