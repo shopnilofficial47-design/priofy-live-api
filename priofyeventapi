@@ -932,7 +932,7 @@
   "3323": {
     "id": "3323",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "29/11/2026",
     "t": "9:30 AM",
