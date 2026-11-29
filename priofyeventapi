@@ -940,7 +940,7 @@
   "3347": {
     "id": "3347",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "30/11/2026",
     "t": "12:30 AM",
