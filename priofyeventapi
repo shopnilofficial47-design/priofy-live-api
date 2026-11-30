@@ -663,7 +663,7 @@
   "3389": {
     "id": "3389",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "01/12/2026",
     "t": "1:45 AM",
