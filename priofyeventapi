@@ -556,7 +556,7 @@
   "3353": {
     "id": "3353",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "30/11/2026",
     "t": "9:00 PM",
