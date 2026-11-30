@@ -431,7 +431,7 @@
   "3350": {
     "id": "3350",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "30/11/2026",
     "t": "7:00 PM",
