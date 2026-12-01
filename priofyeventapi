@@ -306,7 +306,7 @@
   "3399": {
     "id": "3399",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "01/12/2026",
     "t": "2:10 PM",
