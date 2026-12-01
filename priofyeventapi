@@ -642,7 +642,7 @@
   "3426": {
     "id": "3426",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "02/12/2026",
     "t": "12:30 AM",
