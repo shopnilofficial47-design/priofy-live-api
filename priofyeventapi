@@ -2,7 +2,7 @@
   "3403": {
     "id": "3403",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "02/12/2026",
     "t": "6:15 PM",
