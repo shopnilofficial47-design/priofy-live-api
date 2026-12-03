@@ -79,65 +79,6 @@
       }
     ]
   },
-  "3486": {
-    "id": "3486",
-    "visibility": "public",
-    "noti_sent": true,
-    "is_hot": false,
-    "d": "03/12/2026",
-    "t": "8:30 PM",
-    "enc": true,
-    "l": "Iu90nU4eG3SMKFGLLF9r8QF+v4p7T6Ybv7ZQ3Pe2GjQ=",
-    "t1": "KhIhKqLtIKLDw29Qmsd32j5BoOSnywLZLCo7qod/Dg4=",
-    "t2": "g5R9TjW/IjaKwT3C05MTFA==",
-    "lg1": "+0KIblQGfg5MxXhGykt2Yyp5ucDE40WuhNVfC4aRia1IvskaGbpayLbRu9eD38z8+jz/j0I4oVadgdVJ6xqsrw==",
-    "lg2": "+0KIblQGfg5MxXhGykt2Yyp5ucDE40WuhNVfC4aRia1VUe7Lm/CMv0bCWBe+cp/Bm1rSRGLAufc/6v0N3G6MhA==",
-    "llg": "Qb6IBDquM64NTcjwzzRDml2xiLrOgY7ih4sIDoYjTxSdZLwZzz5oYZLgmXlziqASL0390FPYXbzdKxoYNYqhUKyhri+e0ZWUF7FSfaTprK8m7jOZ1TpfXWPFbNkmrDGNPdDyEQw6qfWLypK1Ix1niw==",
-    "s": [
-      {
-        "n": "U4C8u9lIFJNCYhz8U4u8VA==",
-        "u": "jWOGqscojkH9YqAtOnSsZ9wMlHIBEzRyGtzlQwXCL2Sre1WYxd9W6sq/evN7bQlSNEP7xjuBKRAvAm+yGCQsWuM0k7EIfIvuN0Bo7EFLebbZjl0FleRGsrpz2aJWCtE1CH8Fk65KODx/oZOjmiEx8CAvdylq4HCyo50tcS/FXRwfI4TxvL+oPLc4Fwv3AWDptFEWPLOXSZWk4DNByPUK48vV+X0Yi2QLbX2Hto6EQo6pv6CAsLP9g46H9tOOA9Rlg+Cy+4f2IF3mTfJEbi/tE8zAPxIjKNhUiA0GBAH5t9tOjudjrJHOLqMvm9BcxFTQ",
-        "drm": "",
-        "ref": "",
-        "ua": "PXoOJ9AUrf2J7W8HmNeII5/Pv3lP60QiOZXQvv9hWlLPk/ZAK4qj0gP5VQe5uNJnl1lHx7ojeustaqYWe20BncLAkZZcpz7KuwKVFf97/B6+STBR2PrdVk7ll8zqrIi/G86dBPwYOYmS5ivRQ7J7SYcsb1yHXd0yLMiJET+rMms="
-      },
-      {
-        "n": "zWL+MOlKlwN9bGpooQ8/xg==",
-        "u": "pQ7lzh3dn51Qb6UvXnlLfkjjQHUY2ulYLNTSlUgfjUg7XEwGUk+4Fi1Ozv1GlOXH39kzPmWOhLTD2G/cy/RM0y6vfd+1m9orAlbhYQr7FUOVBxxGOJgeUIUaO2RZukdO7fiVkZ30gwj50L9qx4Lu+HHyg3Qiu40juLrM0mVvIUN0yOx9wkw+bO9pLfV4i4JKw7+OiVleLP0e4cePGVqb/bqL8FU84KJpwk0ItForXH0/B2m02wTeYStcbBo27OW7neRF/t1vMJxeGAdCHmw6d8tOrxHD9ByAxL5SP7GL+C0=",
-        "drm": "",
-        "ref": "",
-        "ua": "PXoOJ9AUrf2J7W8HmNeII5/Pv3lP60QiOZXQvv9hWlLPk/ZAK4qj0gP5VQe5uNJnl1lHx7ojeustaqYWe20BncLAkZZcpz7KuwKVFf97/B6+STBR2PrdVk7ll8zqrIi/G86dBPwYOYmS5ivRQ7J7SYcsb1yHXd0yLMiJET+rMms="
-      },
-      {
-        "n": "sHJ9xk4HLHQX0gCzuVFHOg==",
-        "u": "pQ7lzh3dn51Qb6UvXnlLfjtxhBpUFcAm+TMDS64TFs8TalLpHgrrizJpk7ZcXMsS1+w66NNlicPlGfZCmW9xZn+DpTgsUIDnD7dupyfm2yzcaniVrTTYv9WpuJ01Y47YYaRRfrTi+QWQZuZHVPljrasqTnf8Xso7OJxeTS3ZsWMIATx+9B4gUVwylo5KUtIWJa9IAA7b2HWVi3RNzGtfkTBWigG5rihzDtcwNvkB1SIuqSx+bNcng3E2g+zV97dyl9JYYBpN1n/tdmdnLuCIF37+j0B9YsvrsLDBYcVQFUc=",
-        "drm": "",
-        "ref": "",
-        "ua": "PXoOJ9AUrf2J7W8HmNeII5/Pv3lP60QiOZXQvv9hWlLPk/ZAK4qj0gP5VQe5uNJnl1lHx7ojeustaqYWe20BncLAkZZcpz7KuwKVFf97/B6+STBR2PrdVk7ll8zqrIi/G86dBPwYOYmS5ivRQ7J7SYcsb1yHXd0yLMiJET+rMms="
-      },
-      {
-        "n": "4vqyqYPQgILqblj/2TS8mQ==",
-        "u": "pQ7lzh3dn51Qb6UvXnlLfkjjQHUY2ulYLNTSlUgfjUg7XEwGUk+4Fi1Ozv1GlOXHUutuk0+7P5rgQYiCVE5prTr7lGCiXY8Eaw5z/od/TMMCPzEu5gjrOdBSZMZkjdzq14ZBD66lzwV22GQCmCB7vHdqYOcgQl9nDjRXkS1G7evEBj7YVWL87FJ35lQO617WE4AozutRpfIFXWBI6URp6Il0cObm0jNmG4tlNniDOUI4OB9a3bdUPJJrZgd96IfabST+GFch7PTH2iTrH3YudyQ6DqG1hiEEueAE6XOdpAU=",
-        "drm": "",
-        "ref": "",
-        "ua": "PXoOJ9AUrf2J7W8HmNeII5/Pv3lP60QiOZXQvv9hWlLPk/ZAK4qj0gP5VQe5uNJnl1lHx7ojeustaqYWe20BncLAkZZcpz7KuwKVFf97/B6+STBR2PrdVk7ll8zqrIi/G86dBPwYOYmS5ivRQ7J7SYcsb1yHXd0yLMiJET+rMms="
-      },
-      {
-        "n": "Wa1KoNEjrzLN5oAnayHSuQ==",
-        "u": "S3xCUYyc5iGW0NzzrLiIjMQUrNl9sUGNor2BieTUYb0QALvP5tseBLE514JSfgJyRzidaTWejPCbPPKSO0qgJg==",
-        "drm": "",
-        "ref": "",
-        "ua": "PXoOJ9AUrf2J7W8HmNeII5/Pv3lP60QiOZXQvv9hWlLPk/ZAK4qj0gP5VQe5uNJnl1lHx7ojeustaqYWe20BncLAkZZcpz7KuwKVFf97/B6+STBR2PrdVk7ll8zqrIi/G86dBPwYOYmS5ivRQ7J7SYcsb1yHXd0yLMiJET+rMms="
-      },
-      {
-        "n": "4vqyqYPQgILqblj/2TS8mQ==",
-        "u": "pQ7lzh3dn51Qb6UvXnlLfkjjQHUY2ulYLNTSlUgfjUg7XEwGUk+4Fi1Ozv1GlOXHKE8kYGM1ZkSr1/OHCQUB6NRJi1lhVDwxHfBBA9ngTnGb1EKHe8kDtqXUY+nKW6+HkyViGZXcOfjdzLmIWxeXbUAAuTsMtU62zQigxRoCAYy2Apdzxga+DFw/aEXXFLj9aWETY3FOU73dHPUqBMYqldEknTyypO41OBrKwbV2fm/QNPiM8JoL3HwwBU8F3PADG5eGPSmHqfGjE8bV27la+D64Z7e3Gq4/hAM9vjycNB0=",
-        "drm": "",
-        "ref": "",
-        "ua": "PXoOJ9AUrf2J7W8HmNeII5/Pv3lP60QiOZXQvv9hWlLPk/ZAK4qj0gP5VQe5uNJnl1lHx7ojeustaqYWe20BncLAkZZcpz7KuwKVFf97/B6+STBR2PrdVk7ll8zqrIi/G86dBPwYOYmS5ivRQ7J7SYcsb1yHXd0yLMiJET+rMms="
-      }
-    ]
-  },
   "3487": {
     "id": "3487",
     "visibility": "public",
