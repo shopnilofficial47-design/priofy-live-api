@@ -2,7 +2,7 @@
   "3487": {
     "id": "3487",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "04/12/2026",
     "t": "2:00 AM",
@@ -195,7 +195,7 @@
   "3492": {
     "id": "3492",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "04/12/2026",
     "t": "2:00 AM",
@@ -457,7 +457,7 @@
   "3499": {
     "id": "3499",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "04/12/2026",
     "t": "2:00 AM",
@@ -495,7 +495,7 @@
   "3500": {
     "id": "3500",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "04/12/2026",
     "t": "2:00 AM",
@@ -533,7 +533,7 @@
   "3501": {
     "id": "3501",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "04/12/2026",
     "t": "2:00 AM",
@@ -571,7 +571,7 @@
   "3502": {
     "id": "3502",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "04/12/2026",
     "t": "2:00 AM",
