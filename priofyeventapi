@@ -339,7 +339,7 @@
   "3505": {
     "id": "3505",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "04/12/2026",
     "t": "8:30 PM",
