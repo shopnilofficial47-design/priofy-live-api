@@ -678,7 +678,7 @@
   "3526": {
     "id": "3526",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "05/12/2026",
     "t": "1:30 AM",
