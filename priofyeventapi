@@ -117,7 +117,7 @@
   "3511": {
     "id": "3511",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "05/12/2026",
     "t": "11:30 PM",
@@ -256,7 +256,7 @@
   "3532": {
     "id": "3532",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "05/12/2026",
     "t": "11:30 PM",
@@ -574,7 +574,7 @@
   "3551": {
     "id": "3551",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "05/12/2026",
     "t": "11:30 PM",
@@ -678,7 +678,7 @@
   "3554": {
     "id": "3554",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "05/12/2026",
     "t": "11:30 PM",
