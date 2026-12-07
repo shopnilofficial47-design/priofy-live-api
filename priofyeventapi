@@ -102,7 +102,7 @@
   "3622": {
     "id": "3622",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "07/12/2026",
     "t": "7:40 PM",
