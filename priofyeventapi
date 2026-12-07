@@ -130,7 +130,7 @@
   "3628": {
     "id": "3628",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "07/12/2026",
     "t": "5:30 PM",
