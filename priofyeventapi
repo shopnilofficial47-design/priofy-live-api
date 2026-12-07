@@ -464,7 +464,7 @@
   "3640": {
     "id": "3640",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "08/12/2026",
     "t": "2:00 AM",
