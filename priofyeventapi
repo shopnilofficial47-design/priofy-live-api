@@ -56,7 +56,7 @@
   "3630": {
     "id": "3630",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "08/12/2026",
     "t": "11:45 PM",
@@ -137,13 +137,34 @@
         "drm": "",
         "ref": "",
         "ua": "PXoOJ9AUrf2J7W8HmNeII5/Pv3lP60QiOZXQvv9hWlLPk/ZAK4qj0gP5VQe5uNJnl1lHx7ojeustaqYWe20BncLAkZZcpz7KuwKVFf97/B6+STBR2PrdVk7ll8zqrIi/G86dBPwYOYmS5ivRQ7J7SYcsb1yHXd0yLMiJET+rMms="
+      },
+      {
+        "n": "fhVBIuO/8ia7nMt09t8b/g==",
+        "u": "jWOGqscojkH9YqAtOnSsZ9wMlHIBEzRyGtzlQwXCL2R7ReQgUCQzuT57XZUEdKIuUEY9etcjIeqF/sb2JQITpW1s3kCIGO9qsvwJBq2f1Xzs9vPKmSlmbyAKKaedOpJ5ay8PnLGjR1jQ+xPVXXnuYW5USfidQkYQJ8QTqh2MQOTSUsOGWBhRALh9+0ea/79qpB8jP683gfNw9lnVMDkdZ54yJFGUmrOZyQnNOhSrkq/S3W4ydzocP6e0tUOVcV3/sU684myKb4mNvaOPZn1DhJZxDUzCCTUmwVupX1Ji+pxj5ka8wRhHdKRJufiu5hlH",
+        "drm": "",
+        "ref": "",
+        "ua": "PXoOJ9AUrf2J7W8HmNeII5/Pv3lP60QiOZXQvv9hWlLPk/ZAK4qj0gP5VQe5uNJnl1lHx7ojeustaqYWe20BncLAkZZcpz7KuwKVFf97/B6+STBR2PrdVk7ll8zqrIi/G86dBPwYOYmS5ivRQ7J7SYcsb1yHXd0yLMiJET+rMms="
+      },
+      {
+        "n": "v0jAiZzJEwO/SLy9Ed1ygA==",
+        "u": "pQ7lzh3dn51Qb6UvXnlLfu2grjAlZ/nrZBEzPB6l4G3wQsQAyOEuDYvX2oEai47iSdIpdhiGcXWtv2o0D4qR2bEfdYb4SHAiL6D4+khvgej1JIt79tx/Lbp7caBL2PmS/7usBtRbhG9xEHm/o/31mYoDKEcVb64jbwU1z7jyIs4f7h//ZtJXrMJpCrMSOzIcJyNr0uTRmFrqK44fvD2pKtLTzTWgiU5+sfnuwXUdrQV/4j7qcBZ9dBIc7xoVRmSIXWPyJoEg7IwfRvdrF5f27nHJ8/kJVg3HauC+YfGnDVY=",
+        "drm": "",
+        "ref": "",
+        "ua": "PXoOJ9AUrf2J7W8HmNeII5/Pv3lP60QiOZXQvv9hWlLPk/ZAK4qj0gP5VQe5uNJnl1lHx7ojeustaqYWe20BncLAkZZcpz7KuwKVFf97/B6+STBR2PrdVk7ll8zqrIi/G86dBPwYOYmS5ivRQ7J7SYcsb1yHXd0yLMiJET+rMms="
+      },
+      {
+        "n": "2og4Llsa2vg0JxlLG7Fmyg==",
+        "u": "ynVW9w0RiDV9ONgAyzED6tryNUw9WNysuUwVvS0Q/QwHeCQqlvM7Bb4/f89/SJEx7J7kILiXUk5TxpH2Srt53YUqS+Eh9fiIOgcszf46qkw2Rweo8feVXiE7U2UTR5PJjCZ1W11C0VhRRfQ3986chw==",
+        "drm": "",
+        "ref": "OMieEgscudN/jplBXGyglDvWxyTgD7DAOKsrEqUIgO4=",
+        "ua": "PXoOJ9AUrf2J7W8HmNeII5/Pv3lP60QiOZXQvv9hWlLPk/ZAK4qj0gP5VQe5uNJnl1lHx7ojeustaqYWe20BncLAkZZcpz7KuwKVFf97/B6+STBR2PrdVk7ll8zqrIi/G86dBPwYOYmS5ivRQ7J7SYcsb1yHXd0yLMiJET+rMms="
       }
     ]
   },
   "3631": {
     "id": "3631",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "08/12/2026",
     "t": "11:45 PM",
