@@ -687,7 +687,7 @@
   "3653": {
     "id": "3653",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "09/12/2026",
     "t": "12:15 AM",
