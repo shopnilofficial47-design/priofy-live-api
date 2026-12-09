@@ -194,7 +194,7 @@
   "3671": {
     "id": "3671",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "09/12/2026",
     "t": "8:20 AM",
