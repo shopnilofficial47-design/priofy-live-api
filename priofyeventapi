@@ -4209,7 +4209,7 @@
   "3947": {
     "id": "3947",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "10/12/2026",
     "t": "9:00 PM",
