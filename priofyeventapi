@@ -521,7 +521,7 @@
   "3707": {
     "id": "3707",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "10/12/2026",
     "t": "8:45 PM",
