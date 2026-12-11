@@ -5949,7 +5949,7 @@
   "4118": {
     "id": "4118",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "12/12/2026",
     "t": "6:00 AM",
