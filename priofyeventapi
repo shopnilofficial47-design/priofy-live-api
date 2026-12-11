@@ -1043,7 +1043,7 @@
   "3794": {
     "id": "3794",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "12/12/2026",
     "t": "2:15 AM",
