@@ -219,7 +219,7 @@
   "3755": {
     "id": "3755",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "12/12/2026",
     "t": "2:00 AM",
@@ -1123,7 +1123,7 @@
   "3799": {
     "id": "3799",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "12/12/2026",
     "t": "2:00 AM",
