@@ -808,7 +808,7 @@
   "3843": {
     "id": "3843",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "13/12/2026",
     "t": "2:00 AM",
@@ -996,7 +996,7 @@
   "3852": {
     "id": "3852",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "13/12/2026",
     "t": "2:00 AM",
@@ -1082,7 +1082,7 @@
   "3856": {
     "id": "3856",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "13/12/2026",
     "t": "2:00 AM",
