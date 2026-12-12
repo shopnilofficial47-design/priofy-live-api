@@ -1002,7 +1002,7 @@
   "3807": {
     "id": "3807",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "12/12/2026",
     "t": "4:30 PM",
