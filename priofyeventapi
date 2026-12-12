@@ -1119,7 +1119,7 @@
   "3813": {
     "id": "3813",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "12/12/2026",
     "t": "3:50 PM",
