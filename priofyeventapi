@@ -1067,7 +1067,7 @@
   "3812": {
     "id": "3812",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "12/12/2026",
     "t": "3:00 PM",
