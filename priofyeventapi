@@ -714,7 +714,7 @@
   "3785": {
     "id": "3785",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "12/12/2026",
     "t": "6:00 PM",
@@ -752,7 +752,7 @@
   "3786": {
     "id": "3786",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "12/12/2026",
     "t": "6:00 PM",
@@ -790,7 +790,7 @@
   "3787": {
     "id": "3787",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "12/12/2026",
     "t": "6:00 PM",
