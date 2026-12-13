@@ -702,7 +702,7 @@
   "3845": {
     "id": "3845",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "13/12/2026",
     "t": "7:30 PM",
@@ -733,7 +733,7 @@
   "3846": {
     "id": "3846",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "13/12/2026",
     "t": "7:30 PM",
