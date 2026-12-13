@@ -575,7 +575,7 @@
   "3830": {
     "id": "3830",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "13/12/2026",
     "t": "10:15 PM",
