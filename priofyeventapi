@@ -159,65 +159,6 @@
       }
     ]
   },
-  "3887": {
-    "id": "3887",
-    "visibility": "public",
-    "noti_sent": true,
-    "is_hot": false,
-    "d": "14/12/2026",
-    "t": "8:30 PM",
-    "enc": true,
-    "l": "Iu90nU4eG3SMKFGLLF9r8QF+v4p7T6Ybv7ZQ3Pe2GjQ=",
-    "t1": "KhIhKqLtIKLDw29Qmsd32j5BoOSnywLZLCo7qod/Dg4=",
-    "t2": "pxWftKYktNqJl1psV+5lsg==",
-    "lg1": "+0KIblQGfg5MxXhGykt2Yyp5ucDE40WuhNVfC4aRia1IvskaGbpayLbRu9eD38z8+jz/j0I4oVadgdVJ6xqsrw==",
-    "lg2": "+0KIblQGfg5MxXhGykt2Yyp5ucDE40WuhNVfC4aRia3E3W5p0VSjw4mfZ6+t9ET6DTtzR6XqFLRUGnJxQNNOUg==",
-    "llg": "Qb6IBDquM64NTcjwzzRDml2xiLrOgY7ih4sIDoYjTxSdZLwZzz5oYZLgmXlziqASL0390FPYXbzdKxoYNYqhUKyhri+e0ZWUF7FSfaTprK8m7jOZ1TpfXWPFbNkmrDGNPdDyEQw6qfWLypK1Ix1niw==",
-    "s": [
-      {
-        "n": "U4C8u9lIFJNCYhz8U4u8VA==",
-        "u": "jWOGqscojkH9YqAtOnSsZ9wMlHIBEzRyGtzlQwXCL2Sre1WYxd9W6sq/evN7bQlSNEP7xjuBKRAvAm+yGCQsWrJCn6ihTtZJr9T13tQrTymOBnDwbzPE7cleFjPa4a/qxDu3RBOn6lAcMr5sHNYs0Mj7xiwcQ8qQ01YJKEqjl9D1Tgx7lkuaxKlRYH5qrIeoR10mTOGeQLcXV9YGu8vt0+vXwOqeRlGbgE9RW9BIpJFo0y+pK0KR8IQHvMMYQhfyvk8uYMi0OkcLqw/xj4iTaBAOC7Q5iPXPeYyPP8NiM06pMvx2LUTQkiMOUauoIfHf",
-        "drm": "",
-        "ref": "",
-        "ua": "PXoOJ9AUrf2J7W8HmNeII5/Pv3lP60QiOZXQvv9hWlLPk/ZAK4qj0gP5VQe5uNJnl1lHx7ojeustaqYWe20BncLAkZZcpz7KuwKVFf97/B6+STBR2PrdVk7ll8zqrIi/G86dBPwYOYmS5ivRQ7J7SYcsb1yHXd0yLMiJET+rMms="
-      },
-      {
-        "n": "zWL+MOlKlwN9bGpooQ8/xg==",
-        "u": "pQ7lzh3dn51Qb6UvXnlLfkjjQHUY2ulYLNTSlUgfjUg7XEwGUk+4Fi1Ozv1GlOXH4zExz9Nm3EOnNJzyRg2T7DuAFh6d0gsBZLfMvqVGCaRune5o9WEDoDb1PRJdqFHqpL+jLjJn0kxS/ZnYkc9OsKZLQOZGoiwKwYmDArRetotNohMTw5RWWGxa4tGjU367L7ngwJFSAEGKccb6WMM6nxfpCKYQYsCJEqsx3IjGaVerJ4QFLDNYMi1xnA1KwSM3Ti39duWh4TXckUB0LHXAzcTg1eLs5W7PHilHk5ceTQg=",
-        "drm": "",
-        "ref": "",
-        "ua": "PXoOJ9AUrf2J7W8HmNeII5/Pv3lP60QiOZXQvv9hWlLPk/ZAK4qj0gP5VQe5uNJnl1lHx7ojeustaqYWe20BncLAkZZcpz7KuwKVFf97/B6+STBR2PrdVk7ll8zqrIi/G86dBPwYOYmS5ivRQ7J7SYcsb1yHXd0yLMiJET+rMms="
-      },
-      {
-        "n": "sHJ9xk4HLHQX0gCzuVFHOg==",
-        "u": "pQ7lzh3dn51Qb6UvXnlLfjtxhBpUFcAm+TMDS64TFs8TalLpHgrrizJpk7ZcXMsS1+w66NNlicPlGfZCmW9xZn+DpTgsUIDnD7dupyfm2yzcaniVrTTYv9WpuJ01Y47YYaRRfrTi+QWQZuZHVPljrasqTnf8Xso7OJxeTS3ZsWMIATx+9B4gUVwylo5KUtIWJa9IAA7b2HWVi3RNzGtfkTBWigG5rihzDtcwNvkB1SIuqSx+bNcng3E2g+zV97dyl9JYYBpN1n/tdmdnLuCIF37+j0B9YsvrsLDBYcVQFUc=",
-        "drm": "",
-        "ref": "",
-        "ua": "PXoOJ9AUrf2J7W8HmNeII5/Pv3lP60QiOZXQvv9hWlLPk/ZAK4qj0gP5VQe5uNJnl1lHx7ojeustaqYWe20BncLAkZZcpz7KuwKVFf97/B6+STBR2PrdVk7ll8zqrIi/G86dBPwYOYmS5ivRQ7J7SYcsb1yHXd0yLMiJET+rMms="
-      },
-      {
-        "n": "4vqyqYPQgILqblj/2TS8mQ==",
-        "u": "pQ7lzh3dn51Qb6UvXnlLfkjjQHUY2ulYLNTSlUgfjUg7XEwGUk+4Fi1Ozv1GlOXHBQsncjEL69Ef6Von66gZfzpklyM1/N8CwqallPuwHdZQLrMqGTK0DtAJSIC1+mFls33USrInFXvqDbW/GyqQREJu46bdHH4iqeqO87tIwOMm5q+H814edcXoHsXr8SCZBs74D3MZtbmM/dThpfOfn1ToARTlY4AxQCY0FrnPC1fGWrwytJFuJmToTS3J6p69vM/nc4XJl6cAyfjAYqQjUkCds5x6gOX+W5Erwtthygc=",
-        "drm": "",
-        "ref": "",
-        "ua": "PXoOJ9AUrf2J7W8HmNeII5/Pv3lP60QiOZXQvv9hWlLPk/ZAK4qj0gP5VQe5uNJnl1lHx7ojeustaqYWe20BncLAkZZcpz7KuwKVFf97/B6+STBR2PrdVk7ll8zqrIi/G86dBPwYOYmS5ivRQ7J7SYcsb1yHXd0yLMiJET+rMms="
-      },
-      {
-        "n": "5fZqOSnf937L28BpaXGfGg==",
-        "u": "OFeP+gbc8o8FbfiAyojNHQi2MnvUvf7VhrK5eMX/qz+X95tjEhgyL05qjipt0ASiUoseGShP9GoO92VhAZKOZqeTIR2sBep7k/alk2wiuZU=",
-        "drm": "",
-        "ref": "",
-        "ua": "PXoOJ9AUrf2J7W8HmNeII5/Pv3lP60QiOZXQvv9hWlLPk/ZAK4qj0gP5VQe5uNJnl1lHx7ojeustaqYWe20BncLAkZZcpz7KuwKVFf97/B6+STBR2PrdVk7ll8zqrIi/G86dBPwYOYmS5ivRQ7J7SYcsb1yHXd0yLMiJET+rMms="
-      },
-      {
-        "n": "Wa1KoNEjrzLN5oAnayHSuQ==",
-        "u": "S3xCUYyc5iGW0NzzrLiIjMQUrNl9sUGNor2BieTUYb0QALvP5tseBLE514JSfgJyRzidaTWejPCbPPKSO0qgJg==",
-        "drm": "",
-        "ref": "",
-        "ua": "PXoOJ9AUrf2J7W8HmNeII5/Pv3lP60QiOZXQvv9hWlLPk/ZAK4qj0gP5VQe5uNJnl1lHx7ojeustaqYWe20BncLAkZZcpz7KuwKVFf97/B6+STBR2PrdVk7ll8zqrIi/G86dBPwYOYmS5ivRQ7J7SYcsb1yHXd0yLMiJET+rMms="
-      }
-    ]
-  },
   "3888": {
     "id": "3888",
     "visibility": "public",
