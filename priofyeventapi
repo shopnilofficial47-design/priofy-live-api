@@ -34,7 +34,7 @@
   "3896": {
     "id": "3896",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "15/12/2026",
     "t": "3:00 PM",
