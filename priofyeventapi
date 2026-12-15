@@ -156,13 +156,34 @@
         "drm": "",
         "ref": "",
         "ua": "PXoOJ9AUrf2J7W8HmNeII5/Pv3lP60QiOZXQvv9hWlLPk/ZAK4qj0gP5VQe5uNJnl1lHx7ojeustaqYWe20BncLAkZZcpz7KuwKVFf97/B6+STBR2PrdVk7ll8zqrIi/G86dBPwYOYmS5ivRQ7J7SYcsb1yHXd0yLMiJET+rMms="
+      },
+      {
+        "n": "e7uQtw4js7LFEEF+6co3r9oVhPFekGHUItv0lsgNYLw=",
+        "u": "pQ7lzh3dn51Qb6UvXnlLfjtxhBpUFcAm+TMDS64TFs8TalLpHgrrizJpk7ZcXMsSBszmZnuOmO8NR5ZGs63y8WW9iuwK5D/xCqI4+qrJWTkpqWyrxpHbSmZQmkOd6RNOKDdtVjWq1eAFmDes9Z467dVaHJ3i7COv9Isx+Z7RzaRIyJT862VC3PDa1z+yjKhkfKQfwTnMALsW9gsCM+qiYA++Cgykg2qsRuKlhNe48Wu3adKNKY+tGYG1ujuiysB4wZ96ql2UuIs0PhC3Wo9eJ1Vb82ASHSPpcHCfmEmiNdg=",
+        "drm": "",
+        "ref": "",
+        "ua": "PXoOJ9AUrf2J7W8HmNeII5/Pv3lP60QiOZXQvv9hWlLPk/ZAK4qj0gP5VQe5uNJnl1lHx7ojeustaqYWe20BncLAkZZcpz7KuwKVFf97/B6+STBR2PrdVk7ll8zqrIi/G86dBPwYOYmS5ivRQ7J7SYcsb1yHXd0yLMiJET+rMms="
+      },
+      {
+        "n": "MO7CI9pvxRDtyQrabsyKBgLrSCmSQA4W285X7gCbU0M=",
+        "u": "pQ7lzh3dn51Qb6UvXnlLfkjjQHUY2ulYLNTSlUgfjUg7XEwGUk+4Fi1Ozv1GlOXHr6UdLBN6FIKU2u9MTaZK2a9mwDbuFyW+xlJIXGEduWJpfScJnTWeA2MkzYFV14y9mwDwrWvyM+TpM9XiknS1Me/5R7qBBjBy5caNEWkuGU5ktX0tDfjZ+YwdaTnPpoKM2gyZIzaxGR7aa8vfqnnJtL6MpvEUbi5b8HFkD9m0cBIhNzfUx5XzByGjcnKjZMpEW16re3LUTEVVi1DRpZCwP3RHyXhQC18t4B1J1l9+sas=",
+        "drm": "",
+        "ref": "",
+        "ua": "PXoOJ9AUrf2J7W8HmNeII5/Pv3lP60QiOZXQvv9hWlLPk/ZAK4qj0gP5VQe5uNJnl1lHx7ojeustaqYWe20BncLAkZZcpz7KuwKVFf97/B6+STBR2PrdVk7ll8zqrIi/G86dBPwYOYmS5ivRQ7J7SYcsb1yHXd0yLMiJET+rMms="
+      },
+      {
+        "n": "+f25OF61uAuNSKUbWVWjrg==",
+        "u": "Tv08zQKlU2+B0aBF2WU/sqPDBKc6KvrBtbxabfhEP+oboqs1NZMh/30n7DVujAsyExb3RV0if3mh2xJ8U+2VJ6LPh3qChlVUyctE3LsQlieU+yB1qu2r7RjeUiMLcWiO8o5mk8Cq3DB/+diK7VRi0pjYwVeBLc4ew87QWePpbiDuugOvsGyMoYfP8cirrk1iahR3rUpEYYYEfVkU7OZA3A==",
+        "drm": "",
+        "ref": "",
+        "ua": "PXoOJ9AUrf2J7W8HmNeII5/Pv3lP60QiOZXQvv9hWlLPk/ZAK4qj0gP5VQe5uNJnl1lHx7ojeustaqYWe20BncLAkZZcpz7KuwKVFf97/B6+STBR2PrdVk7ll8zqrIi/G86dBPwYOYmS5ivRQ7J7SYcsb1yHXd0yLMiJET+rMms="
       }
     ]
   },
   "3899": {
     "id": "3899",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "16/12/2026",
     "t": "1:45 AM",
@@ -193,7 +214,7 @@
   "3900": {
     "id": "3900",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "16/12/2026",
     "t": "1:45 AM",
@@ -224,7 +245,7 @@
   "3901": {
     "id": "3901",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "16/12/2026",
     "t": "1:45 AM",
