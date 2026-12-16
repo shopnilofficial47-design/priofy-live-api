@@ -183,7 +183,7 @@
   "3916": {
     "id": "3916",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "16/12/2026",
     "t": "2:15 PM",
