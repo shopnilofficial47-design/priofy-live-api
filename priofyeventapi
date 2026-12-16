@@ -49,7 +49,7 @@
   "3903": {
     "id": "3903",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "16/12/2026",
     "t": "8:00 PM",
