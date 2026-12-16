@@ -2340,10 +2340,10 @@
   "4059": {
     "id": "4059",
     "visibility": "public",
-    "noti_sent": true,
+    "noti_sent": false,
     "is_hot": false,
-    "d": "16/12/2026",
-    "t": "2:00 PM",
+    "d": "19/12/2026",
+    "t": "6:00 PM",
     "enc": true,
     "l": "vdqYj0atg0kJltfJ4bbZzufWHWXjHmworxTKyIt3xPWKoiaxaRR1YMAdMU6y6HA4",
     "t1": "Z+1FsjGdUJPVMt5oqCwEkPBl0wfFF2oETHB9JQNB93k=",
