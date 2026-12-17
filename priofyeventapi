@@ -191,7 +191,7 @@
   "3944": {
     "id": "3944",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "17/12/2026",
     "t": "2:15 PM",
