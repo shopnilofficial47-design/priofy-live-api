@@ -685,7 +685,7 @@
   "3990": {
     "id": "3990",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "18/12/2026",
     "t": "12:00 AM",
@@ -744,7 +744,7 @@
   "3991": {
     "id": "3991",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "18/12/2026",
     "t": "12:00 AM",
