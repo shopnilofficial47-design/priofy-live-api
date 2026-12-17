@@ -82,7 +82,7 @@
   "3942": {
     "id": "3942",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "17/12/2026",
     "t": "6:30 AM",
