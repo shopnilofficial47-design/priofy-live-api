@@ -429,7 +429,7 @@
   "3999": {
     "id": "3999",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "18/12/2026",
     "t": "2:15 PM",
