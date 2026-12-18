@@ -277,7 +277,7 @@
   "3985": {
     "id": "3985",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "18/12/2026",
     "t": "11:30 PM",
@@ -315,7 +315,7 @@
   "3986": {
     "id": "3986",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "18/12/2026",
     "t": "11:30 PM",
@@ -353,7 +353,7 @@
   "3987": {
     "id": "3987",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "18/12/2026",
     "t": "11:30 PM",
@@ -436,22 +436,6 @@
         "ua": "PXoOJ9AUrf2J7W8HmNeII5/Pv3lP60QiOZXQvv9hWlLPk/ZAK4qj0gP5VQe5uNJnl1lHx7ojeustaqYWe20BncLAkZZcpz7KuwKVFf97/B6+STBR2PrdVk7ll8zqrIi/G86dBPwYOYmS5ivRQ7J7SYcsb1yHXd0yLMiJET+rMms="
       }
     ]
-  },
-  "3989": {
-    "id": "3989",
-    "visibility": "public",
-    "noti_sent": false,
-    "is_hot": false,
-    "d": "18/12/2026",
-    "t": "11:30 PM",
-    "enc": true,
-    "l": "pcSrBU4LChw5IvgG2pWujsARLIEA/H4qaFdojKzzCSQ=",
-    "t1": "5JWxcTyCA1nvTpDMK4INdA==",
-    "t2": "JEWmQsY6OFTCF9JSC2kl4A==",
-    "lg1": "LaZFiIjGJQzrspsFtbYL5vLH0EaKoRc/R2tXU1JzaLCvOgE37HPL0B8Y67hC9jtxIpBqkBWSicHf7cKQ5+3t8A==",
-    "lg2": "LaZFiIjGJQzrspsFtbYL5vLH0EaKoRc/R2tXU1JzaLCd8rKtWJ+H3RCMt792H3W5Um4op8QUVilBx4gZylFaIA==",
-    "llg": "zoBz9mGMR1Ok+KiA8DRUnjcGw9MCskAGi6YlOd0JdTe8a6qgyHjhQ5hWk/Hr97M1FjBh+8voHqoDoQ4gbYgaxw4ImxyHPwmnEbgnErwU4a3bY8QFPl1GMDWCuaoVpGgf7yd1jPKhUrPLLPsV3mpVc9pviLXSs47ItgwsBWoAFmGEBWk+kxvKAw2aMmJIUSWN",
-    "s": []
   },
   "3994": {
     "id": "3994",
