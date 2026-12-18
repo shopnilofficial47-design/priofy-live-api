@@ -357,7 +357,7 @@
   "4006": {
     "id": "4006",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "19/12/2026",
     "t": "2:00 AM",
