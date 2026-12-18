@@ -908,7 +908,7 @@
   "4018": {
     "id": "4018",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "19/12/2026",
     "t": "1:45 AM",
@@ -1322,7 +1322,7 @@
   "4039": {
     "id": "4039",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "19/12/2026",
     "t": "1:45 AM",
