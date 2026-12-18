@@ -96,9 +96,9 @@
   "3943": {
     "id": "3943",
     "visibility": "public",
-    "noti_sent": true,
+    "noti_sent": false,
     "is_hot": false,
-    "d": "18/12/2026",
+    "d": "19/12/2026",
     "t": "2:00 PM",
     "enc": true,
     "l": "8WoKd1GbuYiR8im/KLVonBgqI8n9nbS/zQMNtUpv/JxOESPGcAF+ZF7Inh8hvTzb",
