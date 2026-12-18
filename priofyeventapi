@@ -413,7 +413,7 @@
   "3998": {
     "id": "3998",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "18/12/2026",
     "t": "3:00 PM",
