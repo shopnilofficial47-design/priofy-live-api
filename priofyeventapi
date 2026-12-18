@@ -311,7 +311,7 @@
   "3988": {
     "id": "3988",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "18/12/2026",
     "t": "7:00 PM",
