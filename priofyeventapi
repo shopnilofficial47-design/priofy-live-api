@@ -1100,7 +1100,7 @@
   "4030": {
     "id": "4030",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "19/12/2026",
     "t": "1:30 AM",
