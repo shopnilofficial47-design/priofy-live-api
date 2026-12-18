@@ -169,9 +169,9 @@
   "3945": {
     "id": "3945",
     "visibility": "public",
-    "noti_sent": true,
+    "noti_sent": false,
     "is_hot": true,
-    "d": "18/12/2026",
+    "d": "20/12/2026",
     "t": "8:30 PM",
     "enc": true,
     "l": "Iu90nU4eG3SMKFGLLF9r8QF+v4p7T6Ybv7ZQ3Pe2GjQ=",
