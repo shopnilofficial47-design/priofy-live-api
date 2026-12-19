@@ -831,7 +831,7 @@
   "4036": {
     "id": "4036",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "19/12/2026",
     "t": "6:00 PM",
@@ -876,7 +876,7 @@
   "4037": {
     "id": "4037",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "19/12/2026",
     "t": "6:00 PM",
@@ -901,13 +901,27 @@
         "drm": "",
         "ref": "8hzi2AwXq8YcTKiGzH3AiNoommGeiGcH8ufLPcASPTyKJgeHL9nzLAo9T5DckgvSbhn18d6BTCTVqq4hgspmfx52afzIbAxNhx/RzZXt+T/+Mr8mUy+Dr7yj8dY6xWHe",
         "ua": "PXoOJ9AUrf2J7W8HmNeII5/Pv3lP60QiOZXQvv9hWlLPk/ZAK4qj0gP5VQe5uNJnl1lHx7ojeustaqYWe20BncLAkZZcpz7KuwKVFf97/B6+STBR2PrdVk7ll8zqrIi/G86dBPwYOYmS5ivRQ7J7SYcsb1yHXd0yLMiJET+rMms="
+      },
+      {
+        "n": "n5HwGJweieeXGC0opRqruNgovK1eWQU0jzEo9qqGzuI=",
+        "u": "pQ7lzh3dn51Qb6UvXnlLfkjjQHUY2ulYLNTSlUgfjUg7XEwGUk+4Fi1Ozv1GlOXHhC2sq86eYpj4mQRKjDT7z3/7KMdbxhAhAeMMTkey8fLEDRH6Y+QtKYXwqhXwp8wPweZ5bPxOuAG/HVLS0ifU8u0SwRSGOExxs9IKsXZ3JBWXbEm4sgWTRCh+bqRzg9Q/G3Ukibil984JHczEPqPu3fhF5dpV6PzmqGsdrMQez+RPM1FFvviuklcSnLylZwXVW7sY+tRPpQUZdHrAX0OZAdhGnSpDeUcI9CkDn6O935U=",
+        "drm": "",
+        "ref": "",
+        "ua": "PXoOJ9AUrf2J7W8HmNeII5/Pv3lP60QiOZXQvv9hWlLPk/ZAK4qj0gP5VQe5uNJnl1lHx7ojeustaqYWe20BncLAkZZcpz7KuwKVFf97/B6+STBR2PrdVk7ll8zqrIi/G86dBPwYOYmS5ivRQ7J7SYcsb1yHXd0yLMiJET+rMms="
+      },
+      {
+        "n": "oBBUhmTocb7cKZZnNXZM6A==",
+        "u": "endSs3GUy4AZxV0yu04vlXZ/h8e24vSCk7cRJGZ8xT0aNbnBvvPE51blTmOG6ENO",
+        "drm": "",
+        "ref": "nLJP4DvROVXzDm/F6MrCKHjfin4YrKBKP5e40aZr39U=",
+        "ua": "PXoOJ9AUrf2J7W8HmNeII5/Pv3lP60QiOZXQvv9hWlLPk/ZAK4qj0gP5VQe5uNJnl1lHx7ojeustaqYWe20BncLAkZZcpz7KuwKVFf97/B6+STBR2PrdVk7ll8zqrIi/G86dBPwYOYmS5ivRQ7J7SYcsb1yHXd0yLMiJET+rMms="
       }
     ]
   },
   "4038": {
     "id": "4038",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "19/12/2026",
     "t": "6:00 PM",
@@ -1323,7 +1337,7 @@
   "4059": {
     "id": "4059",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "19/12/2026",
     "t": "6:00 PM",
