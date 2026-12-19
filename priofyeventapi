@@ -1055,7 +1055,7 @@
   "4052": {
     "id": "4052",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "19/12/2026",
     "t": "4:30 PM",
