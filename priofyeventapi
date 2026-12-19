@@ -983,7 +983,7 @@
   "4031": {
     "id": "4031",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "19/12/2026",
     "t": "8:30 PM",
@@ -1035,7 +1035,7 @@
   "4032": {
     "id": "4032",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "19/12/2026",
     "t": "8:30 PM",
@@ -1080,7 +1080,7 @@
   "4033": {
     "id": "4033",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "19/12/2026",
     "t": "8:30 PM",
@@ -1118,7 +1118,7 @@
   "4034": {
     "id": "4034",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "19/12/2026",
     "t": "8:30 PM",
