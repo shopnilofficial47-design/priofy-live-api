@@ -319,7 +319,7 @@
   "4002": {
     "id": "4002",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "19/12/2026",
     "t": "9:00 PM",
@@ -420,7 +420,7 @@
   "4003": {
     "id": "4003",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "19/12/2026",
     "t": "9:00 PM",
@@ -500,7 +500,7 @@
   "4004": {
     "id": "4004",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "19/12/2026",
     "t": "9:00 PM",
@@ -568,7 +568,7 @@
   "4012": {
     "id": "4012",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "19/12/2026",
     "t": "9:00 PM",
@@ -579,12 +579,27 @@
     "lg1": "LaZFiIjGJQzrspsFtbYL5vLH0EaKoRc/R2tXU1JzaLBSVTYEUtXMzlp8p+BeVJhu",
     "lg2": "LaZFiIjGJQzrspsFtbYL5vLH0EaKoRc/R2tXU1JzaLBdbKrAAzyqt8Of/QQCMezC",
     "llg": "zoBz9mGMR1Ok+KiA8DRUnjcGw9MCskAGi6YlOd0JdTe8a6qgyHjhQ5hWk/Hr97M1FjBh+8voHqoDoQ4gbYgaxw4ImxyHPwmnEbgnErwU4a3bY8QFPl1GMDWCuaoVpGgfYxLGgqY+SY8Csi+dH/t6RCjtgf7ogAJxjnrOEtGjCBue4P7XiR35cxxvAN7S3Kx4",
-    "s": []
+    "s": [
+      {
+        "n": "cCISiq4wT/e+hf2qFrtZRA==",
+        "u": "UbKdlt+A/k8snJlUrlF+eAGTMlY4hiIFRPe1GGlIqTb8A4Lj/E9dxeSUO/C9IZqKiS46nvpOCcL/bOfkjXXcb+WbPcB6JBsRa8ZTtIYO78nh7AFqrt8tRbUc5BMXUtxyJfuC6pFiyErGIixGIom4cOq+0fp/Wnps3UQ/U2yCQ9s=",
+        "drm": "",
+        "ref": "8hzi2AwXq8YcTKiGzH3AiNoommGeiGcH8ufLPcASPTyZUye7Vtp79gxNF3jMKWn7TtJiXLxL+G5YKJ2V7HFOIYPFPS/kkAT4fy3q617kvc0Ms3y1Xuk6ZQ00oY2Pb/+7",
+        "ua": "PXoOJ9AUrf2J7W8HmNeII5/Pv3lP60QiOZXQvv9hWlLPk/ZAK4qj0gP5VQe5uNJnl1lHx7ojeustaqYWe20BncLAkZZcpz7KuwKVFf97/B6+STBR2PrdVk7ll8zqrIi/G86dBPwYOYmS5ivRQ7J7SYcsb1yHXd0yLMiJET+rMms="
+      },
+      {
+        "n": "2DijBb7ftpjmyk/7UnILvQ==",
+        "u": "endSs3GUy4AZxV0yu04vleUeJEdY6XTzd6R3LvQgsD6cEJuoZjdCrodtmchuJxCI",
+        "drm": "",
+        "ref": "nLJP4DvROVXzDm/F6MrCKHjfin4YrKBKP5e40aZr39U=",
+        "ua": "PXoOJ9AUrf2J7W8HmNeII5/Pv3lP60QiOZXQvv9hWlLPk/ZAK4qj0gP5VQe5uNJnl1lHx7ojeustaqYWe20BncLAkZZcpz7KuwKVFf97/B6+STBR2PrdVk7ll8zqrIi/G86dBPwYOYmS5ivRQ7J7SYcsb1yHXd0yLMiJET+rMms="
+      }
+    ]
   },
   "4013": {
     "id": "4013",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "19/12/2026",
     "t": "9:00 PM",
@@ -600,7 +615,7 @@
   "4014": {
     "id": "4014",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "19/12/2026",
     "t": "9:00 PM",
@@ -616,7 +631,7 @@
   "4015": {
     "id": "4015",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "19/12/2026",
     "t": "9:00 PM",
@@ -632,7 +647,7 @@
   "4016": {
     "id": "4016",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "19/12/2026",
     "t": "9:00 PM",
@@ -648,7 +663,7 @@
   "4017": {
     "id": "4017",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "19/12/2026",
     "t": "9:00 PM",
@@ -664,7 +679,7 @@
   "4021": {
     "id": "4021",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "19/12/2026",
     "t": "9:00 PM",
@@ -680,7 +695,7 @@
   "4022": {
     "id": "4022",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "19/12/2026",
     "t": "9:00 PM",
@@ -696,7 +711,7 @@
   "4023": {
     "id": "4023",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "19/12/2026",
     "t": "9:00 PM",
@@ -712,7 +727,7 @@
   "4024": {
     "id": "4024",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "19/12/2026",
     "t": "9:00 PM",
@@ -728,7 +743,7 @@
   "4025": {
     "id": "4025",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "19/12/2026",
     "t": "9:00 PM",
@@ -744,7 +759,7 @@
   "4026": {
     "id": "4026",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "19/12/2026",
     "t": "9:00 PM",
@@ -760,7 +775,7 @@
   "4027": {
     "id": "4027",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "19/12/2026",
     "t": "9:00 PM",
@@ -776,7 +791,7 @@
   "4028": {
     "id": "4028",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "19/12/2026",
     "t": "9:00 PM",
@@ -792,7 +807,7 @@
   "4029": {
     "id": "4029",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "19/12/2026",
     "t": "9:00 PM",
