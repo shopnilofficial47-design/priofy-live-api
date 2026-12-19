@@ -1367,7 +1367,7 @@
   "4043": {
     "id": "4043",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "19/12/2026",
     "t": "9:30 PM",
