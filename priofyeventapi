@@ -1587,7 +1587,7 @@
   "4054": {
     "id": "4054",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "19/12/2026",
     "t": "10:00 PM",
