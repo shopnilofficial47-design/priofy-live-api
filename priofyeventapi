@@ -736,7 +736,7 @@
   "4077": {
     "id": "4077",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "20/12/2026",
     "t": "2:00 AM",
@@ -901,7 +901,7 @@
   "4085": {
     "id": "4085",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "20/12/2026",
     "t": "2:00 AM",
@@ -1066,7 +1066,7 @@
   "4090": {
     "id": "4090",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "20/12/2026",
     "t": "2:00 AM",
