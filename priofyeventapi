@@ -1016,7 +1016,7 @@
   "4072": {
     "id": "4072",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "20/12/2026",
     "t": "1:45 AM",
