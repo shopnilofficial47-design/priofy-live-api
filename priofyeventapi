@@ -1070,7 +1070,7 @@
   "4041": {
     "id": "4041",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "19/12/2026",
     "t": "11:00 PM",
