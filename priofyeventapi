@@ -2,7 +2,7 @@
   "100": {
     "id": "100",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "21/12/2026",
     "t": "4:00 AM",
@@ -696,7 +696,7 @@
   "4114": {
     "id": "4114",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "21/12/2026",
     "t": "4:00 AM",
