@@ -583,7 +583,7 @@
   "4111": {
     "id": "4111",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "21/12/2026",
     "t": "2:00 AM",
@@ -684,7 +684,7 @@
   "4112": {
     "id": "4112",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "21/12/2026",
     "t": "2:00 AM",
