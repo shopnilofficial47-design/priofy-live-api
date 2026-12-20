@@ -518,7 +518,7 @@
   "4108": {
     "id": "4108",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "21/12/2026",
     "t": "2:30 AM",
