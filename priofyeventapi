@@ -854,7 +854,7 @@
   "4106": {
     "id": "4106",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "21/12/2026",
     "t": "1:00 AM",
