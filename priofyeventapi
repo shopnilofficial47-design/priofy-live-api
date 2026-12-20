@@ -450,7 +450,7 @@
   "4063": {
     "id": "4063",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "20/12/2026",
     "t": "10:30 PM",
@@ -645,7 +645,7 @@
   "4065": {
     "id": "4065",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "20/12/2026",
     "t": "10:30 PM",
