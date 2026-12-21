@@ -70,7 +70,7 @@
   "4109": {
     "id": "4109",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "21/12/2026",
     "t": "8:55 PM",
