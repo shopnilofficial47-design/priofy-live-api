@@ -93,7 +93,7 @@
   "4136": {
     "id": "4136",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "23/12/2026",
     "t": "6:20 PM",
