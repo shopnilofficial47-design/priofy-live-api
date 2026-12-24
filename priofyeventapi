@@ -2035,7 +2035,7 @@
   "4268": {
     "id": "4268",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "24/12/2026",
     "t": "8:00 PM",
