@@ -644,7 +644,7 @@
   "4174": {
     "id": "4174",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "26/12/2026",
     "t": "1:05 PM",
