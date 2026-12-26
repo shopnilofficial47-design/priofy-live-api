@@ -225,7 +225,7 @@
   "4181": {
     "id": "4181",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "27/12/2026",
     "t": "2:00 AM",
