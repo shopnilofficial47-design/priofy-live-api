@@ -72,22 +72,6 @@
       }
     ]
   },
-  "5": {
-    "id": "5",
-    "l": "1MVv9K7zgRH8ryDPBhKI48TBu3NHoy5I27V6TzLdxCQiTWq1a0zVdCwwPsMMLF2Y",
-    "t1": "dXr6Oa43G5kTT7XLUBh2RQ==",
-    "t2": "dXr6Oa43G5kTT7XLUBh2RQ==",
-    "lg1": "Qb6IBDquM64NTcjwzzRDml2xiLrOgY7ih4sIDoYjTxSdZLwZzz5oYZLgmXlziqASiVx6Bd2jiYDZJpFlwApU+pinJNhQajvi7/QLToxNOZb2kbPuVMMOwsd0NAio6zX3o1cdWParyR93c1SZPqw2RA==",
-    "lg2": "Qb6IBDquM64NTcjwzzRDml2xiLrOgY7ih4sIDoYjTxSdZLwZzz5oYZLgmXlziqASiVx6Bd2jiYDZJpFlwApU+pinJNhQajvi7/QLToxNOZb2kbPuVMMOwsd0NAio6zX3o1cdWParyR93c1SZPqw2RA==",
-    "llg": "Qb6IBDquM64NTcjwzzRDml2xiLrOgY7ih4sIDoYjTxSdZLwZzz5oYZLgmXlziqASiVx6Bd2jiYDZJpFlwApU+pinJNhQajvi7/QLToxNOZb2kbPuVMMOwsd0NAio6zX3o1cdWParyR93c1SZPqw2RA==",
-    "d": "27/12/2026",
-    "t": "9:30 PM",
-    "visibility": "unpublic",
-    "noti_sent": false,
-    "is_hot": false,
-    "enc": true,
-    "s": []
-  },
   "50": {
     "id": "50",
     "visibility": "public",
