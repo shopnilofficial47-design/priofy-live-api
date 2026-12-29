@@ -254,7 +254,7 @@
   "4208": {
     "id": "4208",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "29/12/2026",
     "t": "10:00 PM",
