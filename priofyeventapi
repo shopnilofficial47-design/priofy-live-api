@@ -150,7 +150,7 @@
   "4243": {
     "id": "4243",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "30/12/2026",
     "t": "9:45 PM",
