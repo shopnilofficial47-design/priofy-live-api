@@ -153,7 +153,7 @@
   "4259": {
     "id": "4259",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "31/12/2026",
     "t": "2:15 PM",
