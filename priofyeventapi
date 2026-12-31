@@ -2,10 +2,10 @@
   "1": {
     "id": "1",
     "visibility": "public",
-    "noti_sent": true,
+    "noti_sent": false,
     "is_hot": false,
-    "d": "31/12/2026",
-    "t": "6:00 PM",
+    "d": "01/01/2027",
+    "t": "1:45 PM",
     "enc": true,
     "l": "1QzvUFCyimbsNApVS+wRsKbXkmNZ++O1IIzvOMO23Nw=",
     "t1": "+GNgPaDiJVeKlN7/vpVDJg==",
