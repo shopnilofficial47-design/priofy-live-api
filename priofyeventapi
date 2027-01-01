@@ -580,7 +580,7 @@
   "4294": {
     "id": "4294",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "01/01/2027",
     "t": "8:00 PM",
