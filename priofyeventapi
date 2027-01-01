@@ -578,7 +578,7 @@
   "4297": {
     "id": "4297",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "01/01/2027",
     "t": "2:15 PM",
