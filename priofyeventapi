@@ -314,7 +314,7 @@
   "4298": {
     "id": "4298",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "02/01/2027",
     "t": "2:00 AM",
