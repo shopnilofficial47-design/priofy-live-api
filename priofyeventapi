@@ -605,7 +605,7 @@
   "4317": {
     "id": "4317",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "02/01/2027",
     "t": "7:00 PM",
@@ -752,7 +752,7 @@
   "4320": {
     "id": "4320",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "02/01/2027",
     "t": "7:00 PM",
