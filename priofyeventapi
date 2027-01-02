@@ -288,7 +288,7 @@
   "4310": {
     "id": "4310",
     "visibility": "public",
-    "noti_sent": false,
+    "noti_sent": true,
     "is_hot": false,
     "d": "02/01/2027",
     "t": "5:30 PM",
